@@ -1,0 +1,6 @@
+apiVersion: "pipelinesascode.tekton.dev/v1alpha1"
+kind: Repository
+metadata:
+  name: quarkus-konflux-test-repository
+spec:
+  url: https://github.com/deanpeterson/quarkus-konflux-test
